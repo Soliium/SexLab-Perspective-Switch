@@ -1,0 +1,6 @@
+*
+!src/
+!src/**
+!README.md
+!LICENSE
+!.gitignore
